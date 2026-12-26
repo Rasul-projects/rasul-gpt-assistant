@@ -1,4 +1,4 @@
-## rasul-gpt-assistant :--      123456789-qwert
+## rasul-gpt-assistant :--      123456789-qwer
 
 
 An intelligent AI chatbot with modern interface, fast performance, and user-friendly design.
